@@ -1,30 +1,47 @@
-INPUT
+**INPUT**
+
  Player name
+ 
  Difficulty level
+ 
  Initial game choices
  
-VALIDATION
+**VALIDATION**
+
  Type validation 
  Range validation 
  Format validation  
 
-CALCULATIONS
+**CALCULATIONS**
+
  Score calculations
+ 
  Movement or physics updates
+ 
  Random number generation for game events
+ 
  Updating player stats
 
-STORAGE
+**STORAGE**
+
  Variables
+ 
  Lists/arrays 
+ 
  Files or save slots
 
-GUI OUTPUTS
+**GUI OUTPUTS**
+
  Displaying updated scores
+ 
  Showing character movement
+ 
  Rendering graphics or text
+ 
  Presenting win/lose messages
 
-FORESEEABLE ERRORS
+**FORESEEABLE ERRORS**
+
  nvalid input type
+ 
  Out-of-range values
