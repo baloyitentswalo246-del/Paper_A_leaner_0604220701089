@@ -1,3 +1,6 @@
+**LEARNER SUCCESS DESK**  
+
+
 **INPUT**
 
  Player name
@@ -9,7 +12,9 @@
 **VALIDATION**
 
  Type validation 
+
  Range validation 
+
  Format validation  
 
 **CALCULATIONS**
@@ -42,6 +47,6 @@
 
 **FORESEEABLE ERRORS**
 
- nvalid input type
+ Invalid input type
  
  Out-of-range values
